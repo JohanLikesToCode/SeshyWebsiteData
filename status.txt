@@ -1,1 +1,6 @@
-No incidents reported.
+Dec 3, 2026
+INCIDENT: Seshy is offline
+SEVERITY: high
+COMPONENTS: Discord Connectivity, Bot Commands & Modules, Bot Backend Link, ER:LC Integration, Roblox Integration, Website & Dashboard
+Dec 3, 06:54 - INVESTIGATING - Seshy appears to be offline. Our monitoring isn't responding either, so we don't know the cause yet. Commands, the dashboard, the ER:LC and Roblox features and security protection aren't working.
+  Sylo automatically generated this incident.
