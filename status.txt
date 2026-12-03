@@ -4,4 +4,5 @@ SEVERITY: high
 COMPONENTS: Discord Connectivity, Bot Commands & Modules, Bot Backend Link, ER:LC Integration, Roblox Integration, Website & Dashboard
 Dec 3, 06:54 - INVESTIGATING - Seshy appears to be offline. Our monitoring isn't responding either, so we don't know the cause yet. Commands, the dashboard, the ER:LC and Roblox features and security protection aren't working.
 Dec 3, 06:56 - IDENTIFIED - Our VPS lost its internet connection. The fault was in the network link of our VPS.
+Dec 3, 07:01 - MONITORING - Seshy is back online. We'll keep an eye on it for a few more minutes before closing this.
   Sylo automatically generated this incident.
