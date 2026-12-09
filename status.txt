@@ -15,4 +15,5 @@ COMPONENTS: Discord Connectivity, Bot Commands & Modules, Security Protection, B
 Dec 9, 16:49 - INVESTIGATING - Seshy appears to be offline. Our monitoring isn't responding either, so we don't know the cause yet. Commands, the dashboard and security protection aren't working.
 Dec 9, 17:02 - INVESTIGATING - We still have nothing from our monitoring, so we've alerted a developer.
 Dec 9, 19:47 - IDENTIFIED - Our VPS restarted. Automatic recovery is working to bring Seshy back.
+Dec 9, 19:49 - MONITORING - Seshy is back online. We'll keep an eye on it for a few more minutes before closing this.
   Sylo automatically generated this incident.
