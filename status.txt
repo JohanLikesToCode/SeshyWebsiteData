@@ -19,3 +19,10 @@ Dec 9, 19:49 - MONITORING - Seshy is back online. We'll keep an eye on it for a 
 Dec 9, 19:50 - MONITORING - Our VPS had restarted due to a antivirus disinfection.
 Dec 9, 19:58 - RESOLVED - Everything has stayed stable, so we're closing this. The disruption lasted about 182 minutes.
   Sylo automatically generated this incident.
+
+Dec 16, 2026
+INCIDENT: Seshy is offline
+SEVERITY: high
+COMPONENTS: Discord Connectivity, Bot Commands & Modules, Security Protection, Bot Backend Link, Website & Dashboard
+Dec 16, 00:01 - INVESTIGATING - Seshy appears to be offline. Our monitoring isn't responding either, so we don't know the cause yet. Commands, the dashboard and security protection aren't working.
+  Sylo automatically generated this incident.
