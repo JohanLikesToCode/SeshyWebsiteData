@@ -25,4 +25,5 @@ INCIDENT: Seshy is offline
 SEVERITY: high
 COMPONENTS: Discord Connectivity, Bot Commands & Modules, Security Protection, Bot Backend Link, Website & Dashboard
 Dec 16, 00:01 - INVESTIGATING - Seshy appears to be offline. Our monitoring isn't responding either, so we don't know the cause yet. Commands, the dashboard and security protection aren't working.
+Dec 16, 00:13 - INVESTIGATING - Our monitoring is still returning nothing, so we've alerted a developer.
   Sylo automatically generated this incident.
