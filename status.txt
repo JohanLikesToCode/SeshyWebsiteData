@@ -31,4 +31,5 @@ Dec 20, 01:08 - MONITORING - Seshy is back online. We'll keep an eye on it for a
 Dec 20, 01:23 - RESOLVED - Everything has stayed stable so we're closing this. The disruption lasted about 5829 minutes. Our VPS stopped responding for a while.
 Dec 20, 01:42 - INVESTIGATING - The problem is back, so we're looking at it again. Our monitoring isn't responding either, so we don't know the cause yet.
 Dec 20, 01:44 - IDENTIFIED - We've traced it to our VPS, which stopped responding for a while.
+Dec 20, 03:00 - IDENTIFIED - Automatic recovery is running and Seshy is coming back online shortly. We will keep watching to confirm it stays stable.
   Sylo automatically generated this incident.
