@@ -21,7 +21,7 @@ Dec 9, 19:58 - RESOLVED - Everything has stayed stable, so we're closing this. T
   Sylo automatically generated this incident.
 
 Dec 16, 2026
-INCIDENT: Seshy incident resolved
+INCIDENT: Seshy is offline
 SEVERITY: high
 COMPONENTS: Discord Connectivity, Bot Commands & Modules, Security Protection, Bot Backend Link, Website & Dashboard
 Dec 16, 00:01 - INVESTIGATING - Seshy appears to be offline. Our monitoring isn't responding either, so we don't know the cause yet. Commands, the dashboard and security protection aren't working.
@@ -29,4 +29,5 @@ Dec 16, 00:13 - INVESTIGATING - Our monitoring is still returning nothing, so we
 Dec 19, 05:10 - INVESTIGATING - We've taken Seshy offline temporarily for scheduled maintenance and thermal management. It should be back today or tomorrow.
 Dec 20, 01:08 - MONITORING - Seshy is back online. We'll keep an eye on it for a few more minutes before closing this.
 Dec 20, 01:23 - RESOLVED - Everything has stayed stable so we're closing this. The disruption lasted about 5829 minutes. Our VPS stopped responding for a while.
+Dec 20, 01:42 - INVESTIGATING - The problem is back, so we're looking at it again. Our monitoring isn't responding either, so we don't know the cause yet.
   Sylo automatically generated this incident.
