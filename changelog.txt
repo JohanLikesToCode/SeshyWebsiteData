@@ -1,27 +1,16 @@
-VERSION 2.0.1
-DATE 2026-12-24
-PERF Commands: The first response now starts almost at once. It used to take about a second.
-FEATURE Message editor: A link button next to Upload image, so you can paste a link instead of uploading.
-FIX Message editor: Servers that already used their own image link now see it filled in instead of an empty box.
-FIX Sessions: Expired Discord image links from the old bot are renewed when the message is posted.
-FIX Sessions: One broken image link no longer stops the whole message from sending.
-FIX Sessions: Owners and administrators can always run `/ssu` and `/ssd`, even if no role is set.
-FIX Sessions: `/ssuvote` checks your role before opening the form, not after you've filled it in.
-UX Moderation: New case and warning messages, with the case number at the bottom.
-UX AutoMod: Reasons are written in plain words, like "Too many capitals".
-UX In-game: Clearer message when a player's name is typed only partly.
-FIX Dashboard: Switching server while inside Community keeps you on the same feature.
-UX Tickets: No limit on how many answers the AI assistant can give in one ticket.
-UX Economy: The casino is off until a server turns it on, with a notice that it uses play coins only.
-UX Dashboard: `/settings` now tells you where the settings went and links to the dashboard.
-
 VERSION 2.0.0
 DATE 2026-12-21
-BREAKING Settings: `/settings` no longer changes anything in Discord. Everything is set up at [seshy.lol/dashboard](https://seshy.lol/dashboard).
-BREAKING Applications: Panels and buttons posted by the old bot stopped working and need to be posted again.
-BREAKING Commands: Some commands have new names. `/ssu_vote` is now `/ssuvote` and `/giveaway create` is now `/giveaway start`.
+BREAKING What you need to know: `/settings` no longer changes anything in Discord. Everything is set up at [seshy.lol/dashboard](https://seshy.lol/dashboard).
+BREAKING What you need to know: Application panels and buttons posted by the old bot stopped working and need to be posted again.
+BREAKING What you need to know: Some commands have new names. `/ssu_vote` is now `/ssuvote` and `/giveaway create` is now `/giveaway start`.
 FEATURE Core: Seshy rebuilt from the start, with about 150 slash commands. v1.1 had 32.
 FEATURE Core: Settings and history from the old bot were moved across for every server.
+PERF Core: Most updates now go live without restarting the bot.
+PERF Core: New database in place of the old settings files.
+SECURITY Core: Encrypted backups, stored away from the main server.
+SECURITY Core: ER:LC keys are never shown again after you save them.
+SECURITY Core: The dashboard checks your permission every time you save.
+PERF Core: Commands start answering almost at once.
 FEATURE Dashboard: A website for every setting, with a page for each module.
 FEATURE Dashboard: Setup wizard that shows a preview while you answer its questions.
 FEATURE Dashboard: `/setup` in Discord shows what's ready and what needs fixing.
@@ -33,6 +22,12 @@ FEATURE Dashboard: Set your own nickname, avatar, banner and bio for Seshy in yo
 FEATURE Dashboard: Export your settings, or import shift and warning history from ERM.
 FEATURE Dashboard: Search across the Community features and filter by what's on.
 UX Dashboard: Works on phones, including the message and command editors.
+FEATURE Dashboard: A link button next to Upload image, so you can paste a link instead of uploading.
+FIX Dashboard: Servers that already used their own image link now see it filled in instead of an empty box.
+FIX Dashboard: Switching server while inside Community keeps you on the same feature.
+UX Dashboard: `/settings` now tells you where the settings went and links to the dashboard.
+UX Applications: Rebuilt, with answers in Discord messages or on the web.
+FEATURE Applications: Panels can hold several applications and link buttons in any order.
 FEATURE Sylo: Assistant inside the dashboard that explains settings or changes them for you.
 FEATURE Sylo: Shows every change before saving, and asks first when it's an important one.
 FEATURE Sylo: Can build ticket panels, applications, web forms and custom commands.
@@ -49,6 +44,10 @@ FEATURE Sessions: Kick players still in game after a shutdown, or anyone who joi
 FEATURE Sessions: Live status message and channel name with players and queue.
 FEATURE Sessions: `/session status` and `/session history`.
 FEATURE Sessions: Votes survive a restart of the bot.
+FIX Sessions: Expired Discord image links from the old bot are renewed when the message is posted.
+FIX Sessions: One broken image link no longer stops the whole message from sending.
+FIX Sessions: Owners and administrators can always run `/ssu` and `/ssd`, even if no role is set.
+FIX Sessions: `/ssuvote` checks your role before opening the form, not after you've filled it in.
 FEATURE Moderation panel: Live web panel for staff, with players, map, logs and evidence in one place.
 FEATURE Moderation panel: Warn, kick, ban or note a player with quick reasons.
 FEATURE Moderation panel: Attach Medal clips, images and links as evidence and watch them in the panel.
@@ -85,6 +84,7 @@ FEATURE In-game: `/erlc refresh` lets members refresh themselves.
 FEATURE In-game: A clear notice when your ER:LC key stops working, on every page that needs it.
 PERF In-game: Commands wait in a queue, so Seshy stays within ER:LC's limits.
 UX In-game: All `/erlc` commands redesigned, with pages.
+UX In-game: Clearer message when a player's name is typed only partly.
 FEATURE Staff: New `/shift manage` and `/shift admin` with buttons for everything.
 FEATURE Staff: `/shift active` shows who is on duty.
 FEATURE Staff: Shifts can start by themselves when a linked staff member joins the game.
@@ -106,10 +106,12 @@ FEATURE Moderation: Warning ladder with presets, or build your own steps.
 FEATURE Moderation: Warnings can expire after a number of days.
 FEATURE Moderation: Actions done by hand in Discord are logged as well.
 FEATURE Moderation: Honeypot channels that catch spam bots.
+UX Moderation: New case and warning messages, with the case number at the bottom.
 FEATURE AutoMod: Around 30 filters, including scams, phishing, IP grabbers, ghost pings and dangerous files.
 FEATURE AutoMod: Each filter can delete, strike, time out, kick or ban.
 FEATURE AutoMod: Strikes add up and expire, with gentle, balanced and strict presets.
 FEATURE AutoMod: Banned words still match when people swap letters around.
+UX AutoMod: Reasons are written in plain words, like "Too many capitals".
 SECURITY Ares: Runs as its own system, so it keeps protecting you while Seshy is being updated.
 SECURITY Ares: 25 anti-nuke protections, each with its own limit and punishment.
 SECURITY Ares: Quarantine removes a member's roles and gives them back on `/ares release`.
@@ -132,8 +134,7 @@ FEATURE Tickets: Ratings after a ticket closes.
 FEATURE Tickets: Smart replies that answer common questions with your own text.
 FEATURE Tickets: Optional AI assistant that hands over when someone wants a person, with a test mode.
 FEATURE Tickets: Every message can be edited.
-UX Applications: Rebuilt, with answers in Discord messages or on the web.
-FEATURE Applications: Panels can hold several applications and link buttons in any order.
+UX Tickets: No limit on how many answers the AI assistant can give in one ticket.
 FEATURE Web forms: Form builder for applications, surveys and sign-ups, with an inbox for answers.
 FEATURE Custom commands: Build commands without code, from 111 kinds of step.
 FEATURE Custom commands: Start them with a slash command, a message or ER:LC chat.
@@ -162,6 +163,7 @@ FEATURE Economy: Banks, sending money and stealing.
 FEATURE Economy: Shops run by each server.
 FEATURE Economy: Casino with 9 games and multiplayer tables for poker, blackjack and roulette. Play coins only.
 FEATURE Economy: Parallax, a pretend market with stocks, crypto and recurring buys.
+UX Economy: The casino is off until a server turns it on, with a notice that it uses play coins only.
 FEATURE Activity: Start Seshy in a voice channel for music and 20 games to play together.
 FEATURE Utilities: `/remind`, `/translate`, `/serverinfo`, `/whois`, `/roleinfo`, `/avatar`, `/banner` and more.
 FEATURE Utilities: `/8ball`, `/cat`, `/dog` and `/meme`. Every one can be switched off.
@@ -171,11 +173,6 @@ FEATURE Seshy App: Staff voice rooms.
 FEATURE Seshy App: Updates itself in the background.
 FEATURE Website: New home, features, team, blog and download pages.
 FEATURE Website: Status page with incident history and uptime.
-PERF Core: Most updates now go live without restarting the bot.
-PERF Core: New database in place of the old settings files.
-SECURITY Core: Encrypted backups, stored away from the main server.
-SECURITY Core: ER:LC keys are never shown again after you save them.
-SECURITY Core: The dashboard checks your permission every time you save.
 
 VERSION 1.1.0
 DATE 2026-05-02
