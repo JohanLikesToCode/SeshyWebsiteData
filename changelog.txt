@@ -1,3 +1,182 @@
+VERSION 2.0.1
+DATE 2026-12-24
+PERF Commands: The first response now starts almost at once. It used to take about a second.
+FEATURE Message editor: A link button next to Upload image, so you can paste a link instead of uploading.
+FIX Message editor: Servers that already used their own image link now see it filled in instead of an empty box.
+FIX Sessions: Expired Discord image links from the old bot are renewed when the message is posted.
+FIX Sessions: One broken image link no longer stops the whole message from sending.
+FIX Sessions: Owners and administrators can always run `/ssu` and `/ssd`, even if no role is set.
+FIX Sessions: `/ssuvote` checks your role before opening the form, not after you've filled it in.
+UX Moderation: New case and warning messages, with the case number at the bottom.
+UX AutoMod: Reasons are written in plain words, like "Too many capitals".
+UX In-game: Clearer message when a player's name is typed only partly.
+FIX Dashboard: Switching server while inside Community keeps you on the same feature.
+UX Tickets: No limit on how many answers the AI assistant can give in one ticket.
+UX Economy: The casino is off until a server turns it on, with a notice that it uses play coins only.
+UX Dashboard: `/settings` now tells you where the settings went and links to the dashboard.
+
+VERSION 2.0.0
+DATE 2026-12-21
+BREAKING Settings: `/settings` no longer changes anything in Discord. Everything is set up at [seshy.lol/dashboard](https://seshy.lol/dashboard).
+BREAKING Applications: Panels and buttons posted by the old bot stopped working and need to be posted again.
+BREAKING Commands: Some commands have new names. `/ssu_vote` is now `/ssuvote` and `/giveaway create` is now `/giveaway start`.
+FEATURE Core: Seshy rebuilt from the start, with about 150 slash commands. v1.1 had 32.
+FEATURE Core: Settings and history from the old bot were moved across for every server.
+FEATURE Dashboard: A website for every setting, with a page for each module.
+FEATURE Dashboard: Setup wizard that shows a preview while you answer its questions.
+FEATURE Dashboard: `/setup` in Discord shows what's ready and what needs fixing.
+FEATURE Dashboard: Member and moderation charts, plus who joined this week, month and year.
+FEATURE Dashboard: Log of who changed which setting, with the old and new value.
+FEATURE Dashboard: Drag and drop message editor for almost everything Seshy posts, with a live preview.
+FEATURE Dashboard: Message buttons and menus can run their own actions, built on a canvas.
+FEATURE Dashboard: Set your own nickname, avatar, banner and bio for Seshy in your server.
+FEATURE Dashboard: Export your settings, or import shift and warning history from ERM.
+FEATURE Dashboard: Search across the Community features and filter by what's on.
+UX Dashboard: Works on phones, including the message and command editors.
+FEATURE Sylo: Assistant inside the dashboard that explains settings or changes them for you.
+FEATURE Sylo: Shows every change before saving, and asks first when it's an important one.
+FEATURE Sylo: Can build ticket panels, applications, web forms and custom commands.
+FEATURE Home: One page with your servers, your inbox and anything waiting for you.
+FEATURE Home: A page for each server with a cover, announcements, links and an about section.
+FEATURE Home: Public profile at seshy.lol/@yourname, with more than 80 ways to customise it.
+FEATURE Home: Link your Roblox account once and use it in every server.
+UX Sessions: `/ssu`, `/ssd` and `/ssuvote` rebuilt.
+FEATURE Sessions: Set up sessions from inside Discord when something is missing.
+FEATURE Sessions: Start and end sessions on a schedule, in your own timezone.
+FEATURE Sessions: End a session when your ER:LC server has been empty for a while.
+FEATURE Sessions: Open channels when a session starts and close them when it ends.
+FEATURE Sessions: Kick players still in game after a shutdown, or anyone who joins while you're closed. Staff are never kicked.
+FEATURE Sessions: Live status message and channel name with players and queue.
+FEATURE Sessions: `/session status` and `/session history`.
+FEATURE Sessions: Votes survive a restart of the bot.
+FEATURE Moderation panel: Live web panel for staff, with players, map, logs and evidence in one place.
+FEATURE Moderation panel: Warn, kick, ban or note a player with quick reasons.
+FEATURE Moderation panel: Attach Medal clips, images and links as evidence and watch them in the panel.
+FEATURE Moderation panel: Each player's full record, with search and editing for past cases.
+FEATURE Moderation panel: Right-click wheel with in-game actions such as heal, message, jail and refresh.
+FEATURE Moderation panel: Hold Shift to pick several players and act on all of them at once.
+FEATURE Moderation panel: Announcements, documents, staff calls and session controls as quick actions.
+FEATURE Moderation panel: Player graph, live feed and a searchable game log.
+FEATURE Moderation panel: Permissions for each role, with locked options greyed out.
+FEATURE Live map: Every player on the ER:LC map, moving along the roads.
+FEATURE Live map: Street names and postal codes, with more appearing as you zoom in.
+FEATURE Live map: Teleport players by dragging their dot or right-clicking the map.
+FEATURE Live map: Bring a linked player into your voice channel.
+FEATURE Watchdog: Flags new Roblox accounts, speeding, large groups and odd avatars for staff to review.
+FEATURE Watchdog: Spots staff who are on shift but not in game, or using commands off duty.
+FEATURE Watchdog: Cases can be picked up, handed over and closed.
+FEATURE Zones: Draw safe zones and areas of play on the map, and choose what happens when they're broken.
+FEATURE Zones: New Life Rule checks after a death.
+FEATURE Dispatch: In-game 911 calls posted to Discord with the caller, place, vehicle, nearest units and a map.
+FEATURE Dispatch: Optional voice callouts in your radio channel, with an alert tone.
+FEATURE Dispatch: 28 dispatcher voices to pick from, with samples, and a different one for each department.
+FEATURE Dispatch: Separate settings for player calls and automated calls.
+FEATURE In-game: Join, leave, kill, command and mod call logs in the channels you choose.
+FEATURE In-game: Webhook support for your own `;` commands in the ER:LC chat.
+FEATURE In-game: `;vc` moves people to a voice channel and `;ss` calls nearby players to a staff scene.
+FEATURE In-game: `;sod` shows an announcement to every staff member on duty.
+FEATURE In-game: Playtime tracking with levels, roles, `/playtime view` and a leaderboard that updates itself.
+FEATURE In-game: Ban BOLOs. Flag a player, have it approved, and they're banned when they next join.
+FEATURE In-game: Vehicle and team limits based on Discord roles.
+FEATURE In-game: Nickname check, so members in game carry their Roblox name in Discord.
+FEATURE In-game: Alerts for mass commands and for commands used off duty.
+FEATURE In-game: Welcome message for players who join your server.
+FEATURE In-game: `/erlc refresh` lets members refresh themselves.
+FEATURE In-game: A clear notice when your ER:LC key stops working, on every page that needs it.
+PERF In-game: Commands wait in a queue, so Seshy stays within ER:LC's limits.
+UX In-game: All `/erlc` commands redesigned, with pages.
+FEATURE Staff: New `/shift manage` and `/shift admin` with buttons for everything.
+FEATURE Staff: `/shift active` shows who is on duty.
+FEATURE Staff: Shifts can start by themselves when a linked staff member joins the game.
+FEATURE Staff: Activity requirements by hours, mod calls or messages.
+FEATURE Staff: Promotions, demotions and infractions from `/staff`, each with its own channel.
+FEATURE Staff: Your own infraction types and messages.
+FEATURE Staff: Points system with guidelines, stages, suspensions, quotas and appeals.
+FEATURE Staff: Leave requests with approval, early return and limits.
+FEATURE Staff: Manager tab with a roster, staff profiles, private notes and shift records.
+FEATURE Staff: Weekly availability, shown in each person's own timezone.
+FEATURE Staff: Documents your whole team can read, with every version kept.
+FEATURE Staff: `/request staff` calls for help when you're short on duty.
+FEATURE Staff: Staff Sync takes in-game powers away from people who are no longer staff.
+FEATURE Priorities: Members ask with `/priority request`, staff accept and run the timer.
+FEATURE Priorities: Groups, extensions, cooldowns and the in-game priority timer.
+FEATURE Moderation: `/mute`, `/unmute`, `/lock`, `/unlock` and `/clearwarnings`.
+FEATURE Moderation: Two staff levels, with a permission for each command.
+FEATURE Moderation: Warning ladder with presets, or build your own steps.
+FEATURE Moderation: Warnings can expire after a number of days.
+FEATURE Moderation: Actions done by hand in Discord are logged as well.
+FEATURE Moderation: Honeypot channels that catch spam bots.
+FEATURE AutoMod: Around 30 filters, including scams, phishing, IP grabbers, ghost pings and dangerous files.
+FEATURE AutoMod: Each filter can delete, strike, time out, kick or ban.
+FEATURE AutoMod: Strikes add up and expire, with gentle, balanced and strict presets.
+FEATURE AutoMod: Banned words still match when people swap letters around.
+SECURITY Ares: Runs as its own system, so it keeps protecting you while Seshy is being updated.
+SECURITY Ares: 25 anti-nuke protections, each with its own limit and punishment.
+SECURITY Ares: Quarantine removes a member's roles and gives them back on `/ares release`.
+SECURITY Ares: `/ares lockdown` closes every channel and `/ares unlock` restores them as they were.
+SECURITY Ares: Raid Shield covers big role pings, webhooks, outside apps and thread floods.
+SECURITY Ares: Anti-raid detects join waves and the same message sent from many accounts.
+SECURITY Ares: Anti-bot keeps unwanted bots out.
+SECURITY Ares: Shared blacklists between servers, joined with a code.
+SECURITY Ares: Readiness score that shows what's still open in your server.
+FEATURE Welcome: Welcome messages in several channels, private messages, join roles and nicknames.
+FEATURE Welcome: Goodbye messages.
+FEATURE Welcome: Welcome Journey, a page new members click through, with more than 60 templates.
+FEATURE Verification: One click, a captcha or a Roblox sign-in.
+FEATURE Verification: Creates the Verified and Unverified roles and sets up your channels for you.
+FEATURE Tickets: Panels with buttons or a menu, and a team, category and questions for each type.
+FEATURE Tickets: Claim, hold, rename, and add or remove people.
+FEATURE Tickets: Warning and automatic close when a ticket goes quiet.
+FEATURE Tickets: Transcripts you can open on the website.
+FEATURE Tickets: Ratings after a ticket closes.
+FEATURE Tickets: Smart replies that answer common questions with your own text.
+FEATURE Tickets: Optional AI assistant that hands over when someone wants a person, with a test mode.
+FEATURE Tickets: Every message can be edited.
+UX Applications: Rebuilt, with answers in Discord messages or on the web.
+FEATURE Applications: Panels can hold several applications and link buttons in any order.
+FEATURE Web forms: Form builder for applications, surveys and sign-ups, with an inbox for answers.
+FEATURE Custom commands: Build commands without code, from 111 kinds of step.
+FEATURE Custom commands: Start them with a slash command, a message or ER:LC chat.
+FEATURE Custom commands: Options, pop-up forms, conditions, loops and saved values.
+FEATURE Custom commands: Test runs, run history and older versions you can go back to.
+FEATURE Custom commands: Ready-made ideas to start from.
+FEATURE Giveaways: Required and blocked roles, rerolls, cancelling and `/giveaway list`.
+FEATURE Partnerships: `/partner` handles partners, adverts and representatives in one place.
+FEATURE Community: Reaction roles and button roles.
+FEATURE Community: Automatic roles for voice channels, ER:LC teams and your server tag.
+FEATURE Community: Counting channel.
+FEATURE Community: Starboard.
+FEATURE Community: Star reviews with `/feedback`.
+FEATURE Community: AFK notes, with a message to everyone who missed you.
+FEATURE Community: Boost thank-you messages.
+FEATURE Leveling: XP from chat and voice, with role rewards, multipliers and a leaderboard.
+FEATURE Leveling: Rank cards with `/rank`.
+FEATURE Music: Play from YouTube, SoundCloud, Spotify, Apple Music, Deezer and more.
+FEATURE Music: Live player at [seshy.lol/music](https://seshy.lol/music), with lyrics that follow the song.
+FEATURE Music: Save playlists, or import one from a link.
+FEATURE Music: DJ mode, DJ roles, vote skip and sound effects.
+FEATURE Text to speech: Seshy reads a text channel aloud in voice.
+FEATURE Economy: One wallet that works in every server.
+FEATURE Economy: Apply for jobs and earn coins in 40 short games.
+FEATURE Economy: Banks, sending money and stealing.
+FEATURE Economy: Shops run by each server.
+FEATURE Economy: Casino with 9 games and multiplayer tables for poker, blackjack and roulette. Play coins only.
+FEATURE Economy: Parallax, a pretend market with stocks, crypto and recurring buys.
+FEATURE Activity: Start Seshy in a voice channel for music and 20 games to play together.
+FEATURE Utilities: `/remind`, `/translate`, `/serverinfo`, `/whois`, `/roleinfo`, `/avatar`, `/banner` and more.
+FEATURE Utilities: `/8ball`, `/cat`, `/dog` and `/meme`. Every one can be switched off.
+FEATURE Seshy App: Windows app that lets you moderate a player by clicking them in Roblox.
+FEATURE Seshy App: Your panel, shifts and staff announcements over the game.
+FEATURE Seshy App: Staff voice rooms.
+FEATURE Seshy App: Updates itself in the background.
+FEATURE Website: New home, features, team, blog and download pages.
+FEATURE Website: Status page with incident history and uptime.
+PERF Core: Most updates now go live without restarting the bot.
+PERF Core: New database in place of the old settings files.
+SECURITY Core: Encrypted backups, stored away from the main server.
+SECURITY Core: ER:LC keys are never shown again after you save them.
+SECURITY Core: The dashboard checks your permission every time you save.
+
 VERSION 1.1.0
 DATE 2026-05-02
 PERF Core: Migrated command system to cogs for modular performance improvements.

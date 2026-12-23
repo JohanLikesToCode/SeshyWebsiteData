@@ -1,3 +1,131 @@
+ID: seshy-v2-is-here
+TITLE: Seshy v2 is here
+SUBHEADING: We rebuilt the whole bot. This is what changed, and what you need to do.
+DESCRIPTION: Seshy v2 is out and free for every ER:LC server: a web dashboard, a live moderation panel, 911 dispatch, tickets, custom commands, Ares security and more.
+DATE: 2026-12-24
+AUTHOR: The Seshy Team
+CATEGORY: announcements
+IMAGE: https://iili.io/ybq2onqR.png
+IMAGE_ALT: Seshy v2, with the new dashboard and moderation panel behind it
+FORMAT: 2
+CONTENT_START
+Seshy v2 went live at midnight on **21 December**, Sydney time. We posted a few quick lines from a phone that night and promised a proper announcement. Sorry it took three days. Here it is.
+
+The old Seshy ran sessions, warned people and kept you inside one very long `/settings` menu. It had 32 slash commands. v2 has about 150, but most of the work went into everything around them: a website where you set the bot up, a panel your staff can moderate from, and a direct line to your ER:LC server.
+
+It's all free, as it was before.
+
+:::callout info If you already use Seshy
+- Your settings and history from the old bot came across with you
+- `/settings` has moved to the [dashboard](https://seshy.lol/dashboard)
+- Application panels and buttons posted by the old bot stopped working, so post them again
+:::
+
+## Setting up takes a few minutes now
+
+![The setup wizard asking whether to log dashboard changes](https://iili.io/eqim5afo.png){align=center}
+
+When you open the dashboard for a new server, a wizard asks what you want and shows you what it will look like. Say no to anything you don't need. Everything can be changed later, and you can type `/setup` in Discord to see what's ready and what still needs fixing.
+
+After that, every module has its own page. There are charts for members and moderation, and a log of who changed which setting.
+
+![The dashboard home page of an example server](https://iili.io/va9NAh5t.png){align=center}
+
+## Sessions still come first
+
+It's where the name comes from, so we rebuilt sessions before anything else. `/ssu`, `/ssd` and `/ssuvote` are still here, and now they can run themselves. Seshy can start sessions on a schedule, open and lock channels with them, and end one when your ER:LC server has been empty for a while.
+
+You also get a proper editor for the messages. Drag in text, pictures and buttons, and what you see is what Seshy posts.
+
+![Editing the startup message in the new message editor](https://iili.io/bGAq1ETC.png){align=center}
+
+## A panel for whoever is on duty
+
+![The moderation panel with a player selected and a warning being written](https://iili.io/YFndGgbK.png){align=center}
+
+The **moderation panel** is the biggest addition in v2. It opens in your browser and shows who's in game, what they've done before and who else is on shift. Pick a player, choose a reason, add a Medal clip, done.
+
+The live map is in there too. Right-click someone to message them, bring them to you or pull them into a voice channel.
+
+![The live map with street names and postal codes](https://i.postimg.cc/sxd1mgLF/img-1790765193.png){width=66% align=center}
+
+If you'd rather stay in Roblox, the [Seshy App](https://seshy.lol/download) for Windows lets you click a player in game and warn, kick or ban them from there.
+
+Managers have their own tab for shifts, leave, promotions, infractions and staff points. Staff who leave your Discord can lose their in-game powers automatically.
+
+## 911 calls that reach your officers
+
+![A police call posted to Discord with a map](https://i.postimg.cc/G2b5yFc6/img-1790765550.png){width=75% align=center}
+
+Someone calls 911 in game, and Seshy posts it to Discord with the caller, the street and postal, the nearest units and a map. Turn on voice and it joins your radio channel and reads the call out. There are 28 dispatcher voices, and each department can have its own.
+
+## Ares is its own system now
+
+![Ares protections, with limits for mass bans and kicks](https://iili.io/rYaU5KQc.png){align=center}
+
+Ares watches for the things a hijacked admin account does: mass bans, deleted channels, dangerous permissions being handed out. You decide how many is too many. By default it takes the account's roles away and holds it until a person has looked.
+
+It also runs separately from the rest of the bot. When we restart Seshy to update something, Ares keeps watching.
+
+New in v2 are raid detection, shared blacklists between servers, and **Raid Shield** for the raids that don't bother with @everyone and ping your biggest role instead.
+
+## Build your own commands
+
+![A custom points command built from steps](https://iili.io/q6ELZ87W.png){align=center}
+
+If Seshy doesn't have a command you want, you can make it without writing code. Pick what starts it (a slash command, a message, or something typed in ER:LC chat), then add steps. There are more than 100 to choose from, plus ready-made ones to copy. Test it before anyone else can use it, and go back to an older version if you break it.
+
+## Everything else your members touch
+
+![The Community page with its list of features](https://iili.io/VsKgMSz6.png){align=center}
+
+Community used to mean applications, giveaways and partnerships. It now has 19 features you can switch on one at a time.
+
+**Tickets** are the big one. You get panels, claiming, ratings and a transcript you can open in your browser. An optional AI assistant can answer the easy questions, and it hands over when someone asks for a person.
+
+![A ticket with the assistant answering a question](https://i.postimg.cc/NfYyqBhR/img-1794612105.png){width=75% align=center}
+
+There's also verification through Roblox, music with [its own live player](https://seshy.lol/music), text to speech, levels, a starboard, web forms, reaction roles and a welcome page your new members click through.
+
+## And some things just for fun
+
+![The casino lobby](https://i.postimg.cc/pTYDh5Ff/img-1795337058.png){align=center}
+
+Everyone has one Seshy wallet that works in every server. You earn coins by getting a job and playing short games, then spend them in a server's shop, on a pretend stock market or in the casino. They're play coins with no real money involved, and the casino stays off until a server owner turns it on.
+
+You can also start Seshy as an Activity in a voice channel and play one of 20 games together, including Mafia, Wordle and Connect Four.
+
+## Ask Sylo
+
+![Sylo answering a question about startup roles](https://i.postimg.cc/ZKTqsH3W/img-1794612242.png){width=50% align=center}
+
+Can't find a setting? Sylo is the purple face at the top of the dashboard. Ask it where something is, or ask it to change it for you. It shows you what it's about to change first.
+
+## What went wrong on launch day
+
+Discord only lets a bot register so many commands in a day, and we ran into that limit while adding ours. If you typed a new command on day one and nothing came up, that's why. It took longer to clear than we told you it would, and we should have said so sooner.
+
+All of the commands are registered now. If you still can't see one, restart Discord.
+
+We've kept fixing things since. Commands answer much faster than they did at launch, and expired pictures from the old bot get renewed when Seshy posts them. The [changelog](https://seshy.lol/changelog) has the full list.
+
+## Your turn
+
+1. Open the [dashboard](https://seshy.lol/dashboard) and pick your server
+2. Post your application panels again if you used them
+3. Tell us what's broken in the [support server](https://discord.gg/y5MTA5Qe2r)
+
+New here? [Add Seshy to your server](https://discord.com/api/oauth2/authorize?client_id=1077877101983707168&permissions=8&scope=bot).
+
+## Thank you
+
+More than 750 servers use Seshy today. We don't run ads and there's nothing to buy, so nearly all of you came because another staff team told you about it.
+
+To the testers who spent months on a half-finished bot, and to everyone who reported a bug instead of just leaving: this one's yours. Go run a session.
+CONTENT_END
+
+=====================================
+
 ID: uplink-shutdown-2026
 TITLE: Uplink Is Shutting Down
 SUBHEADING: A passion project that set out to make ER:LC moderation simple has closed its doors.
