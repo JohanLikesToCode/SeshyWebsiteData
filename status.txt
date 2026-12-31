@@ -40,3 +40,9 @@ Dec 20, 04:14 - IDENTIFIED - Our VPS restarted.
 Dec 20, 15:27 - MONITORING - Seshy is back online. We'll keep an eye on it for a few more minutes before closing this.
 Dec 20, 15:36 - RESOLVED - Everything has stayed stable, so we're closing this. The disruption lasted about 6688 minutes.
   Sylo automatically generated this incident.
+
+Dec 31, 2026
+MAINTENANCE: V2.1 Website Migration
+SEVERITY: maintenance
+COMPONENTS: Bot Commands & Modules, Website & Dashboard, Bot Backend Link, Discord Connectivity
+Dec 31, 01:45 - IN_PROGRESS - We are upgrading the website. Most of it is complete and now we are allowing the bot to register the new changes.
