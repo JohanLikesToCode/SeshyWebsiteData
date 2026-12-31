@@ -47,3 +47,4 @@ SEVERITY: maintenance
 COMPONENTS: Bot Commands & Modules, Website & Dashboard, Bot Backend Link, Discord Connectivity
 Dec 31, 01:45 - IN_PROGRESS - We are upgrading the website. Most of it is complete and now we are allowing the bot to register the new changes.
 Dec 31, 01:46 - IDENTIFIED - A small bug has been found that has not moved over to the new website. We are currently working on the fix.
+Dec 31, 05:25 - RESOLVED - Complete.
