@@ -24,6 +24,13 @@ UX Tickets: Settings are one list of sections, with much less text.
 FEATURE Music: Playlists show their songs straight away and open much faster the second time.
 UX Music: Lyrics have more room and scroll smoothly.
 UX AutoMod: Gentler rules, and new case messages with the case number at the bottom.
+FEATURE Website: A new download page for the Seshy App.
+UX Tickets: The on switch now sits beside AI Assistant and Smart Replies.
+UX Configuration: Settings are split into tabs, with your server page and Seshy's bio.
+FEATURE Configuration: An emoji picker, and emojis show the way Seshy posts them.
+FIX Moderation: Fixed problems with `/purge`, `/ban` and `/whois`.
+FIX Commands: Custom commands warn you about names that don't exist.
+FIX Dashboard: Image fields show links you already saved.
 FIX Sessions: Fixes to vote buttons and the vote time limit.
 FIX Giveaways: Giveaway pictures no longer fail to send.
 FIX Ares: Fixed an error when using `/ares calm`.
