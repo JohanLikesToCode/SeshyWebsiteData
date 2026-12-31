@@ -1,3 +1,60 @@
+ID: seshy-2-1
+TITLE: Seshy 2.1: a new look
+SUBHEADING: What changed between 2.0 and 2.1.
+DESCRIPTION: Seshy 2.1 redesigns the whole website, from the home page to the dashboard and moderation panel, and fixes a list of things reported since 2.0.
+DATE: 2026-12-31
+AUTHOR: The Seshy Team
+CATEGORY: announcements
+IMAGE: https://seshy.lol/shots/home.webp
+IMAGE_ALT: The new Seshy dashboard for a server
+FORMAT: 2
+CONTENT_START
+Seshy 2.0 came out on 21 December. Ten days later, here is 2.1. Most of it is the website: every page has been redesigned. The bot works the same way, and your settings are where you left them.
+
+:::callout info Nothing to set up again
+Your settings, panels and history carry over. If a page looks odd right after the update, refresh it once.
+:::
+
+## The dashboard
+
+Module pages are simpler and use plainer words. AutoMod, Ares, ER:LC, staff and Community changed the most.
+
+If a switch needs something set up first, it is now greyed out and says what is missing. Before, you could turn it on and nothing would happen. When you choose who Ares trusts, members and bots are now separate lists.
+
+## The moderation panel
+
+![The new moderation panel](https://seshy.lol/shots/panel.webp){align=center}
+
+The panel has a new layout that fits your screen. If you hover over a control you don't know, it tells you what it does.
+
+## Phones and tablets
+
+Menus and buttons are bigger, and the layouts were reworked for small screens. You can do your setup from a phone without zooming in.
+
+## Everything else on the site
+
+- The home page, features, download, team, blog, changelog and status pages are new
+- Seshy Home has a new editor for your public profile, with a live preview
+- Ticket transcripts are easier to read
+- The blackjack table has more room, and the win message is much calmer
+
+## Fixed and added since 2.0
+
+- Staff can verify someone by hand with `/verify manual`
+- Session votes show who voted and how many are still needed
+- Music playlists open much faster
+- AutoMod is gentler, and case messages were redesigned
+- Fixes for giveaway pictures, vote buttons, `/ares calm` and the "More options" button on tickets
+
+The [changelog](https://seshy.lol/changelog) has the full list.
+
+## If something looks wrong
+
+A change this big can miss things. Tell us in the [support server](https://discord.gg/y5MTA5Qe2r), with a screenshot and the device you were using.
+CONTENT_END
+
+=====================================
+
 ID: seshy-v2-is-here
 TITLE: Seshy v2 is here
 SUBHEADING: We rebuilt the whole bot. This is what changed, and what you need to do.

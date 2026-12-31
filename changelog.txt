@@ -1,3 +1,33 @@
+VERSION 2.1.0
+DATE 2026-12-31
+UX Website: Every page has a new look, from the home page to the dashboard, the moderation panel and Seshy Home.
+UX Website: New layouts for phones and tablets, with bigger menus and buttons.
+FEATURE Website: A new home page that shows the dashboard and the moderation panel in action.
+UX Website: New sign-in, 404, offline and link pages.
+FEATURE Website: Your account shows in the menu on public pages once you sign in.
+UX Website: Times are written out in full, like "2 hours 30 minutes".
+UX Dashboard: Switches you can't use yet are greyed out, with the reason beside them.
+FEATURE Dashboard: A separate list of bots when you choose who Ares trusts.
+UX Dashboard: Simpler pages for AutoMod, Ares, ER:LC, staff and Community.
+FIX Dashboard: The "More options" button on ticket types works.
+UX Moderation panel: A new layout that fits the screen, with hints when you hover over a control.
+UX Profile: A new editor for your public profile, with a live preview.
+UX Casino: A roomier blackjack table, with chips that move when you bet and win.
+UX Casino: A calmer message when you win.
+UX Transcripts: Cleaner ticket transcripts, with who closed the ticket and how long it was open.
+FEATURE Sessions: See who voted and how many votes are still needed.
+FEATURE Sessions: Staff can start a session by hand while a vote is running.
+UX Verification: Simpler page that uses the Roblox account you already linked.
+FEATURE Verification: Staff can verify someone with `/verify manual`.
+UX Welcome: The two ways to verify are now large cards with icons.
+UX Tickets: Settings are one list of sections, with much less text.
+FEATURE Music: Playlists show their songs straight away and open much faster the second time.
+UX Music: Lyrics have more room and scroll smoothly.
+UX AutoMod: Gentler rules, and new case messages with the case number at the bottom.
+FIX Sessions: Fixes to vote buttons and the vote time limit.
+FIX Giveaways: Giveaway pictures no longer fail to send.
+FIX Ares: Fixed an error when using `/ares calm`.
+
 VERSION 2.0.0
 DATE 2026-12-21
 BREAKING What you need to know: `/settings` no longer changes anything in Discord. Everything is set up at [seshy.lol/dashboard](https://seshy.lol/dashboard).
